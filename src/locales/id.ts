@@ -35,7 +35,7 @@ export const indonesian = {
   "新版": "Baru",
   "更新": "Perbarui",
   "托盘常驻与全局快捷键设置": "Pengaturan baki sistem dan pintasan global",
-  "叠号 · AI 助手多账号工作台": "Kampung Agent · Pengelola Akun AI",
+  "叠号 · AI 助手多账号工作台": "kentz agent · Pengelola Akun AI",
   "主导航": "Navigasi utama",
   "消息与对话": "Pesan dan percakapan",
   "消息": "Pesan",
